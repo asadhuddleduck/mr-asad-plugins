@@ -4,7 +4,7 @@
   "version": "1.0.1",
   "description": "Your Workout app log, read and built by your own assistant: exercises, your programme, history and next up, with Undo in the app.",
   "author": {
-    "name": "Huddle Duck Ltd",
+    "name": "Mr. Asad",
     "email": "hello@asadshah.co.uk",
     "url": "https://workout.asadshah.co.uk"
   },
@@ -18,7 +18,7 @@
     "training log",
     "apple watch"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://workout.asadshah.co.uk/connect",
   "supportUrl": "https://workout.asadshah.co.uk/support",
   "privacyPolicyUrl": "https://workout.asadshah.co.uk/privacy",
