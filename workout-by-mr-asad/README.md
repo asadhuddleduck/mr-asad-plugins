@@ -27,4 +27,4 @@ claude plugin install workout-by-mr-asad@mr-asad-plugins
 
 Setup for every app: https://workout.asadshah.co.uk/connect. Privacy: https://workout.asadshah.co.uk/privacy. Terms: https://workout.asadshah.co.uk/terms. Help: https://workout.asadshah.co.uk/support or hello@asadshah.co.uk.
 
-Version 1.0.0. Licence: MIT.
+Version 1.0.1. Licence: MIT.
