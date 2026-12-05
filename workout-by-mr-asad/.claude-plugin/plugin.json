@@ -1,0 +1,26 @@
+{
+  "name": "workout-by-mr-asad",
+  "displayName": "Workout by Mr. Asad",
+  "version": "1.0.0",
+  "description": "Your Workout app log, read and built by your own assistant: exercises, your programme, history and next up, with Undo in the app.",
+  "author": {
+    "name": "Huddle Duck Ltd",
+    "email": "hello@asadshah.co.uk",
+    "url": "https://workout.asadshah.co.uk"
+  },
+  "homepage": "https://workout.asadshah.co.uk/connect",
+  "repository": "https://github.com/asadhuddleduck/mr-asad-plugins",
+  "license": "MIT",
+  "keywords": [
+    "gym",
+    "workout",
+    "strength training",
+    "training log",
+    "apple watch"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://workout.asadshah.co.uk/connect",
+  "supportUrl": "https://workout.asadshah.co.uk/support",
+  "privacyPolicyUrl": "https://workout.asadshah.co.uk/privacy",
+  "termsOfServiceUrl": "https://workout.asadshah.co.uk/terms"
+}

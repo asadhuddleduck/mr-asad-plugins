@@ -1,0 +1,16 @@
+{
+  "name": "mr-asad-plugins",
+  "owner": {
+    "name": "Huddle Duck Ltd",
+    "email": "hello@asadshah.co.uk"
+  },
+  "description": "Claude plugins for the apps by Mr. Asad, made by Huddle Duck Ltd.",
+  "plugins": [
+    {
+      "name": "workout-by-mr-asad",
+      "source": "./workout-by-mr-asad",
+      "description": "Your Workout app log, read and built by your own assistant: exercises, your programme, history and next up, with Undo in the app.",
+      "category": "productivity"
+    }
+  ]
+}
