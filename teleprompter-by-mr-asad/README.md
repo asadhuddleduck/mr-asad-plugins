@@ -27,4 +27,4 @@ claude plugin install teleprompter-by-mr-asad@mr-asad-plugins
 
 Setup for every app: https://teleprompter.asadshah.co.uk/connect. Privacy: https://teleprompter.asadshah.co.uk/privacy. Terms: https://teleprompter.asadshah.co.uk/terms. Help: https://teleprompter.asadshah.co.uk/support or hello@asadshah.co.uk.
 
-Version 1.0.0. Licence: MIT.
+Version 1.0.1. Licence: MIT.

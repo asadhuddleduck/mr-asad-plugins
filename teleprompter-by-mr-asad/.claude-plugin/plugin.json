@@ -1,7 +1,7 @@
 {
   "name": "teleprompter-by-mr-asad",
   "displayName": "Teleprompter by Mr. Asad",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Send a script you wrote with your assistant to the Teleprompter by Mr. Asad app on your iPhone, with a notification, and change or read the scripts already there.",
   "author": {
     "name": "Mr. Asad",
