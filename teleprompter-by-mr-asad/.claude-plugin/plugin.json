@@ -18,6 +18,7 @@
     "iphone",
     "recording"
   ],
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://teleprompter.asadshah.co.uk/connect",
   "supportUrl": "https://teleprompter.asadshah.co.uk/support",
   "privacyPolicyUrl": "https://teleprompter.asadshah.co.uk/privacy",
