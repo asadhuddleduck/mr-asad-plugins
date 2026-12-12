@@ -7,8 +7,8 @@ the scripts waiting there, read one back, and replace the title or text of one y
 
 ## What it contains
 
-- One remote MCP server, `teleprompter`, at https://teleprompter.asadshah.co.uk/mcp. You sign in with the Apple account you use in the app
-  and choose Allow. Its tools: send_script, update_script, list_scripts, get_script.
+- One remote MCP server, `teleprompter`, at https://teleprompter.asadshah.co.uk/mcp. You sign in by scanning a code with the Teleprompter
+  app on your iPhone and tapping Allow there (or with an email and password set in the app). Its tools: send_script, update_script, list_scripts, get_script.
 - One skill, `send-to-teleprompter`, written as plain steps: used when you ask to send a script to your teleprompter or
   iPhone, or have just finished a script you will film.
 

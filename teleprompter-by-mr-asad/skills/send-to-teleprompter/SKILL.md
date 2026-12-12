@@ -19,7 +19,7 @@ person's own library and own iPhone.
    "Part 2" in the titles.
 3. If a call fails part way and you try again, pass the same idempotency_key both times so the script is saved once.
 4. Tell the person in one line what the result says: the title, the word count, the read time, and the phone state.
-   - notified: it is on their iPhone now.
+   - notified: it is saved and a notification is on its way to their iPhone.
    - no_phone: it is saved; they see it once they sign in to the app on their iPhone with the same account.
    - notifications_off: it is saved and waiting in the app's Scripts list; notifications are off on the iPhone.
    - push_failed: it is saved; the notification did not go through, and the app shows it when opened.
