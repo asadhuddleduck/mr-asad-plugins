@@ -11,6 +11,12 @@
       "source": "./workout-by-mr-asad",
       "description": "Your Workout app log, read and built by your own assistant: exercises, your programme, history and next up, with Undo in the app.",
       "category": "productivity"
+    },
+    {
+      "name": "teleprompter-by-mr-asad",
+      "source": "./teleprompter-by-mr-asad",
+      "description": "Send a script you wrote with your assistant to the Teleprompter by Mr. Asad app on your iPhone, with a notification, and change or read the scripts already there.",
+      "category": "productivity"
     }
   ]
 }

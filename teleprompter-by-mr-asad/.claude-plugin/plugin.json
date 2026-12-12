@@ -1,0 +1,25 @@
+{
+  "name": "teleprompter-by-mr-asad",
+  "displayName": "Teleprompter by Mr. Asad",
+  "version": "1.0.0",
+  "description": "Send a script you wrote with your assistant to the Teleprompter by Mr. Asad app on your iPhone, with a notification, and change or read the scripts already there.",
+  "author": {
+    "name": "Mr. Asad",
+    "email": "hello@asadshah.co.uk",
+    "url": "https://teleprompter.asadshah.co.uk"
+  },
+  "homepage": "https://teleprompter.asadshah.co.uk/connect",
+  "repository": "https://github.com/asadhuddleduck/mr-asad-plugins",
+  "license": "MIT",
+  "keywords": [
+    "teleprompter",
+    "script",
+    "video",
+    "iphone",
+    "recording"
+  ],
+  "documentationUrl": "https://teleprompter.asadshah.co.uk/connect",
+  "supportUrl": "https://teleprompter.asadshah.co.uk/support",
+  "privacyPolicyUrl": "https://teleprompter.asadshah.co.uk/privacy",
+  "termsOfServiceUrl": "https://teleprompter.asadshah.co.uk/terms"
+}
